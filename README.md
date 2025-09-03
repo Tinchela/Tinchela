@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+- 🔭 I’m currently working in AT Innovando Juntos
+- ⚡ At the moment I’m a student at Universidad ORT
+- 💬 I enjoy problem solving and helping others
+- 🌱 I describe myself as a very active person and enjoy takings walks and playing football in my free time
+
 <!--
 **Tinchela/Tinchela** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
